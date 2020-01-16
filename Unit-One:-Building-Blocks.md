@@ -12,8 +12,6 @@ These questions form the basis on which we will build the rest of the course. Th
 
 We'll start with a primer on basic business structures, from sole proprietorships to corporations—examining the benefits and drawbacks of each—to answer the questions of "Who?". 
 
-Then the focus will shift to agency and employment to help us answer the question "How do we work with others?".
-
 <a name="table">**Chapters**</a>
 
 1.  [Business Structures and Models](#bsm)  
