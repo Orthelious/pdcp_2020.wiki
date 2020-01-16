@@ -29,20 +29,21 @@ Pronouns: He/Him/His
 ###### Course Website
 
 https://github.com/Orthelious/pdcp_2020/wiki
+
 ### ***Sections:***  
 
-* [Course Information](#course)
+* [Course Information](#course)  
 * [Grading Policies](#grading)
 * [Class Policies](#policies)
 
 ## <a name="course">1. Course Information</a>
 
-A. Course Description
-B. Prerequisite Knowledge
-C. Course Website and Resources
-D. Course Units
-E. Schedule 
-F. Communication Methods
+A. Course Description  
+B. Prerequisite Knowledge  
+C. Course Website and Resources  
+D. Course Units  
+E. Schedule   
+F. Communication Methods   
 
 ### A. Course Description
 
@@ -143,19 +144,19 @@ This course has eight units. Each unit is a *basic* primer on a set of business 
 
 ### F. Communication methods
 
-- **Github** — Course content
-- **Email** — Class updates and general announcements
+- **Github** — Course content  
+- **Email** — Class updates and general announcements 
 
 ## <a name="grading">Grading Policies</a>
 
-A. Grading Breakdown
-B. Grading Scale for Course Grade
-C. Scoring Rubric for Workshops
-D. Make-Up Workshop Policies
+A. Grading Breakdown  
+B. Grading Scale for Course Grade  
+C. Scoring Rubric for Workshops  
+D. Make-Up Workshop Policies   
 
 <img src="https://media.giphy.com/media/3o7aTtRiVx75hwQTcY/giphy.gif" style="zoom:150%;" />
 
-This course will have 14 workshops—one for each of our class sessions (minus the first day of class). Each assessment is worth 5 points for a total of 70 points. All assessments are pass/fail. 
+This course will have 14 workshops—one for each of our class sessions (minus the first day of class). Each assessment is worth 5 points for a total of 70 points. All assessments are pass/fail.   
 
 *Why?* This course is focused on the practical application of business concepts to your own practices. It is not about selecting the right answer on a quiz or writing the perfect essay. *We're going to practice what we preach.*
 
@@ -198,12 +199,12 @@ All workshops are pass/fail. Incomplete and/or late assessments will receive hal
 
 ## <a name="policies">3. Class Policies</a>
 
-A. Class Etiquette
-B. Attendence Policy
-C. Request for Accomodations
-D. Recording Policy
-E. Safer Spaces Policy
-D. Support Resources
+A. Class Etiquette  
+B. Attendence Policy  
+C. Request for Accomodations  
+D. Recording Policy  
+E. Safer Spaces Policy   
+D. Support Resources  
 
 ### A. Class Etiquette  
 
