@@ -30,7 +30,3 @@ Pronouns: He/Him/His
 
 https://github.com/Orthelious/pdcp_2020/wiki
 
-## Quick Links
-
-- Syllabus
-- Workshops
