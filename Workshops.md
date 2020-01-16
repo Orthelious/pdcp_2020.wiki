@@ -25,14 +25,3 @@ Each class we will do one in-class workshop to practice what we preach.
 
 
 
-
-
-
-
-## 1. Lightning Business Build
-
-(uses tarot deck)
-
-## 2. Hire Your Friends
-
-(uses tarot deck)
