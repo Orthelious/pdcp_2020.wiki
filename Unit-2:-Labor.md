@@ -16,20 +16,31 @@
 
 # <a name="ANR">1. Agency and Representation</a>
 
-This is the first of our chapters to focus on *relationships.* How do we define our relationship to other people when conducting business? Many of these answers can be found in the legal concept of Agency. 
+<img src="https://media.giphy.com/media/PoEDLC8JXUPIadHPjQ/giphy.gif" alt="Atlanta" style="zoom:150%;" />
+
+This is the first of our chapters to focus on *relationships.* How do we define our relationship to other people when conducting business? Many of these answers can be found in the legal concept of **Agency**. 
 
 >"The definition of agency law deals with agent-principal relationship and it's a relationship where one party has the legal authority to act in place of another." [[Source: upcounsel.com]](https://www.upcounsel.com/definition-of-agency-law)
 
-*Some key questions Agency helps us answer:*
 
-* Do they represent us? To what extent?
-* Are they our employee? An independent contractor?
+
+Where one person has the **legal authority** to **act** in the place of another.
+
+* What are some examples of an agency in your own lives?
+* What are some examples of agency in creative practices?
+
+
+
+The concept of agency guides us in answering some essential questions in business:
+
+* Does this person/company represent us? To what extent?
+* Are they our employee? Or are they an independent contractor?
 * Do I represent them? To what extent?
 * Am I an employee or an independent contractor?
-* How does our relationship affect our power and control over one another?
-* What laws do I have to follow? Do they?
-* How do we start a relationship? How do we end one?
-
+* How much power and control does this person/company have over my work? Over me?
+* What power can I exercise over others?
+* What laws do I have to follow? Do they have to follow?
+* How do we start a relationship? How long does it last? How can we end one?
 
 *Three sections to this chapter:*
 
@@ -40,23 +51,28 @@ C. [The Essential Four Components](#four)
 
 ## <a name=relationships>A. Relationships</a>
 
-As an introduction to this topic, we're going to start things off with  these three primary types of agency relationships: 
+As an introduction to this topic, we're going to start things off with these three primary types of relationships: 
 
 1. **PRINCIPAL AND AGENT**  
-   A party who conducts business on behalf of and in the interest of a principal.
+   *A party who conducts business on behalf of and in the interest of a principal.*    
+
+   * This is our default starting point for agency. For any business relationship, the agent and principal should be clearly defined. 
+
+   
+
+   —The following relationships are both *types* of and Agent/Principal relationship—
+   
+   
 
 2. **EMPLOYER AND EMPLOYEE**	
-   An agent who works for a principal **AND** whose methods and working
-   conditions are controlled by the principal.
+   *An agent who works for a principal **AND** whose methods and working conditions are controlled by the principal.*  
 
 3. **PRINCIPAL AND INDEPENDENT CONTRACTOR**  
-   A party who is **contracted** to do work for a principal, but whose methods and working conditions **are not** controlled by the principal. 
+   *A party who is **contracted** to do work for a principal, but whose methods and working conditions **are not** controlled by the principal.* 
 
 These relationships can appear to be straightforward when you're talking about only two or three parties conducting a single piece of business—but few projects are limited to just a few parties. 
 
-***Let's take a look at some examples of projects in creative practices that involve multiple, sometimes complex, relationships:***  
-
-For each of these examples, try to guess how many parties are involved and what their business structures could be. And what are their relationships of these parties to each other?
+Let's take a look at some examples of projects in creative practices that involve multiple, sometimes complex, relationships. For each of these examples, try to guess how many parties are involved and what their business structures could be. And what are their relationships of these parties to each other?
 
 1. [*Mimus · ATONATON*](https://www.youtube.com/watch?v=B9jwNWiEd_M)
 2. [*TransMilenio*](https://www.youtube.com/watch?v=cU6ImWY4IBc)
@@ -69,21 +85,21 @@ For each of these examples, try to guess how many parties are involved and what 
 
 ## <a name="agency">B. Defining Agency</a>
 
-The relationships in the prior examples all represent some form of an agency relationship. 
-
 ### A1 — What is agency?
 
 **AGENCY** — A consensual relationship created by contract or by law where one party, the **principal**, grants authority for another party, the **agent**, to act on behalf of and under the control of the principal to deal with a **third party**.
 
 An agency relationship is **fiduciary** in nature, and the actions and words of an agent exchanged with a third party *bind the principal*.  
 
+<img src="https://media.giphy.com/media/erhZo31DGgvza/giphy.gif" alt="gandalf" style="zoom:200%;" />
+
 #### *// Why is Agency Important?*
 
-2. **Augmentation** — You can augment your creative practice utilizing the skills and knowledge of others. 
+* **Augmentation** — You can augment your creative practice utilizing the skills and knowledge of others. 
 
-3. **Representation** — You can empower someone to carry out your wishes and who has your best interests in mind.
+* **Representation** — You can empower someone to carry out your wishes, who (should) have your best interests in mind.
 
-4. **Employment** — The Understanding agency is an essential aspect of being an employee and/or employer and knowing whether someone is an employee or an independent contractor.
+* **Employment** — The Understanding agency is an essential aspect of being an employee and/or employer and knowing whether someone is an employee or an independent contractor.
 
 ### A2 — Some Helpful Definitions
 
@@ -148,19 +164,23 @@ The are four essential components that help us determine what type and to what e
 
 ### C1 — **Formation** · **Control** · **Authority** · **Liability**
 
-1. **FORMATION**  
+1. #### **FORMATION**  
+
+   <img src="https://media.giphy.com/media/pHb82xtBPfqEg/giphy.gif" style="zoom:150%;" />
+
    *How are agency relationships started?*  
    There are four primary, somewhat wonky, ways to form an agency relationship:
 
    * By **Agreement**: Both parties agree to a relationship by verbal or written agreement.
-
    * By **Ratification**: A third party sets up the relationship, and the agent and the principal agree. Think of this like matchmaking.
-
    * By **Operation of Law**: Agencies that are recognized by courts in the absence of a formal agreement. Think of family relationships—in an emergency, your parents or guardians would act as your agents. 
+   * By **Estoppel**: A second party gives a third party *the impression* that they are acting on behalf of the Principal—even though there is no established agent/principal relationship. This one is extra sticky and hard to understand. 
+     * "Agency by estoppel is still considered a legally binding agency relationship. This means that an individual or company cannot unofficially give someone the appearance of working on their behalf but then distance themselves from the consequences of that ostensible agent's actions. In other words, if a company supplies someone with office stationery, branded business cards, and an office in their building – in other words, giving them the appearance of being an official representative of the company – then they are liable for that person's actions on behalf of the company, including any loans or insurance policies they have issued." [Source: insuranceopedia](https://www.insuranceopedia.com/definition/667/agency-by-estoppel) 
 
-   * By **Estoppel**: A second party gives a third party *the impression* that they work for the Principal—even though there is no established agent/principal relationship. For example, the 2nd party gives the 3rd party a sales offer letter on your letterhead, even though the 2nd party is not your agent. The 3rd party can reasonably assume an agency relationship exists. *This is a bad thing.* 
+2. #### **CONTROL**  
 
-2. **CONTROL**  
+   <img src="https://media.giphy.com/media/a9wFQSc0oRQGI/giphy.gif" alt="cat herding" style="zoom:200%;" />
+
    *What level of control does the Principal have over the Agent?*  
    This component is about to what extent does a Principal exercise control over an agent.
 
@@ -170,18 +190,24 @@ The are four essential components that help us determine what type and to what e
    * Can the principal determine the agent’s working conditions?
    * Is the relationship exclusive?
 
-3. **AUTHORITY**  
+3. #### **AUTHORITY**  
+
+   <img src="https://media.giphy.com/media/F0uvYzyr2a7Li/giphy.gif" alt="king" style="zoom:150%;" />
+
    *What is the agent empowered to do?*  
    i.e. How much authority can an agent operate with on the Principal's behalf?
 
-   *Two types:*
+   *Two types:*     
 
    * **Actual Authority** — The principal assigns express or implied powers to 
      the agent.
    * **Apparent Authority** — The principal, knowingly or mistakenly, permits an agent to act with authority they were never expressly granted. (This is where agency by estoppel could come into play.)
 
-4. **LIABILITY**
-   *Can you be held responsible for an agent's actions?*
+4. #### **LIABILITY**
+
+   <img src="https://media.giphy.com/media/5tgSqvN35QvhZttqXq/giphy.gif" alt="blame" style="zoom:100%;" />
+
+   *Can you be held responsible for an agent's actions?*   
 
    * Certain agents are able to enter into legally binding agreements on your behalf.
    * You could also be held liable for an agent's conduct.
