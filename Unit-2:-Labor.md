@@ -16,6 +16,7 @@
 
 # <a name="ANR">1. Agency and Representation</a>
 
+
 ![](https://media.giphy.com/media/PoEDLC8JXUPIadHPjQ/giphy.gif)
 
 This is the first of our chapters to focus on *relationships.* How do we define our relationship to other people when conducting business? Many of these answers can be found in the legal concept of **Agency**. 
