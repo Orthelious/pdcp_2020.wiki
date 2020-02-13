@@ -287,18 +287,18 @@ In chapter one we covered the high level basics of the three primary types of IP
 
 * How to take legal action.
 * Takedown notices and cease-and-desist letters.
-* Specific IP laws like the Digital Millennium Copyright Act
-* Pricing and structures for licenses 
+* How specific IP laws like the Digital Millennium Copyright Act work
+* Pricing and structures for licenses and royalties
 * Essential contract elements for a licensing agreement
 
 Additionally, in this chapter we will touch on the Visual Artist Rights Act, a federal law with an interesting origin. 
 
 *» A few notes*
 
-* IP protections ≠ Prerequisites to creation
-* Remember that correct answers ≠ Right answers
-* This lecture only covers United States law. I do not have the time nor expertise to cover international IP laws and regulations.
-* I am not a lawyer. Take what I say with a grain of salt. I’m more like a... swimming pool lifeguard.
+* Remember that IP protections ≠ Prerequisites to creation
+* Remember that Correct Answers ≠ Right answers
+* This lecture only covers United States law. I do not have the time nor the expertise to cover international IP laws and regulations.
+* I am not a lawyer. Take what I say with a grain of salt. I’m more like a... swimming pool lifeguard, just trying to make sure you don't drown in lawsuits. 
 
 ## <a name="patents">A. Patents</a>
 
@@ -366,6 +366,7 @@ For obtainning patents, the USPTO is the federal agency you have to work with. T
 
 * The term of a patent is 20 years.
 * Under certain circumstances this can be extended.
+  * *This is the type of thing you'd want a lawyer to advise you on.* 
 
 ### A7 — The Patent Process
 
@@ -606,10 +607,11 @@ C. [Elements of an licensing and royalty agreement](#ele)
 
 *What does a license do?*
 
-* Licenses are basically ‘permissions for use.’ They allow a rights holder to let someone else yse their work **in a limited capacity.**
-* Licenses are a **type of agreement.** Much like everything else in this class, a license should be locked into a contract of some kind.  
+* Licenses are basically ‘permissions for use.’ They allow a rights holder to let someone else use their work **in a limited capacity.**
+* Licenses are a **type of agreement.** Much like everything else in this class, a license should be locked into a **written contract**.  
 * They are based on the concept of **divisibility**. The Copyright Act of 1976 allows copyright holders to grant narrowly defined licenses (i.e. permissions) dividing up the rights of their copyrighted works.
 * Licenses can apply to Patents, Copyrights and Trademarks.
+* Licenses do not have to be ongoing. They can be for a very specfiic time frame. 
 
 Think of licesing as granting a ‘limited copyright’ to someone else.
 
@@ -656,7 +658,9 @@ There are endless ways that one can set up a royalty. To start off, here are jus
 
 * **Net Sales** — You receive a percentage of total sales. 
 
-  For example, your agent sells hundreds of your prints of all different sizes. Rather than assign a different, unique percentage per artwork, you agree to a 10% take of the final sales total.  
+  For example, your agent sells hundreds of your prints of all different sizes. Rather than assign a different, unique percentage per artwork, you agree to a 10% take of the final sales total.
+
+  ​	- *Why do this? It can give the seller more flexiblity in pricing for sales based on the market.*
 
 * **Guaranteed Minimum** — Regardless if the merchandise sells or not, you are paid a guaranteed minimum payment. 
 
@@ -666,7 +670,9 @@ There are endless ways that one can set up a royalty. To start off, here are jus
 
 Please remember that these are *just* starting points. Things get complex when you start examining how licenses and royalties apply across different creative practices. 
 
-Royalties can get very complex and do not always serve the creator's needs. For example:
+Royalties can get very complex and do not always serve the creator's needs. 
+
+For example:
 [Ending a Seven-Year Dispute, a US Court Rules That Artists Aren’t Entitled to Royalties for Artworks Resold at Auction · ArtNet
 
 ](https://news.artnet.com/art-world/us-appeals-court-strikes-royalties-law-1314857)
@@ -684,7 +690,7 @@ License and royalty agreements acutally protect *both parties*
 
 * The licensor (IP owner) has their copyright protected from misuse and is paid for the use of their IP
 
-* The licensee (Buyer) is protected from claims of improper use by the licensor, as the terms for use are spelled out in the agreement. 
+* The licensee (IP requester) is protected from claims of improper use by the licensor, as the terms for use are spelled out in the agreement. 
 
 ### C2 — Essential elements of a licensing and royalty agreement:
 
@@ -725,7 +731,7 @@ E. The Public Domain
 
 ## A. Transference
 
-The idea behind transferrence is that you are literally giving all of the rights to someone else. 
+The idea behind transferrence is that you are literally *giving* all of the rights to someone else. You don't get it back, whereas with a license those rights are only *lent* to another party. 
 
 *A quick definition:*
 
