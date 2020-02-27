@@ -125,9 +125,9 @@ He signed an exclusive contract with Surrey NanoSystems, giving he—and only he
 
 ## A3 — Creating a legally binding agreement
 
-![](https://media.giphy.com/media/elUGwgiPOdq7e/giphy.gif)
-![](https://media.giphy.com/media/ZAZL4FcKUnpFC/giphy.gif)
-![](https://media.giphy.com/media/erhZo31DGgvza/giphy.gif)
+<img src="https://media.giphy.com/media/elUGwgiPOdq7e/giphy.gif" style="zoom:150%;" />
+<img src="https://media.giphy.com/media/ZAZL4FcKUnpFC/giphy.gif" style="zoom:150%;" />
+<img src="https://media.giphy.com/media/erhZo31DGgvza/giphy.gif" style="zoom:200%;" />
 
 In order to create an agreement that is legally binding, you have to meet a surprisingly low number of requirements. 
 
@@ -241,69 +241,69 @@ What I really like about this video is it ties in what we've discussed in the in
 
 Contracts can contain what seems like endless amounts of clauses, articles, provisions, etc. Too many to cover in this course. Below are just some of the more common clauses to be aware of: 
 
-**— PARTIES**
+**B1 — PARTIES**
 
 * Who is this contract between?
 
-**— TERM (TIME)**
+**B2 — TERM (TIME)**
 
 * What is the duration of this contract?
 * When does it start?
 * Are there key dates?
 
-**— PURPOSE**
+**B3 — PURPOSE**
 
 * You’ll sometimes see this in sections like “Statement of Work,” “Terms of Service,” and “Engagement”
 * What is this contract for?
 * What is the scope of the work?
 
-**— PAYMENT AND PRICE**
+**B4 — PAYMENT AND PRICE**
 
 * How much are you getting paid?
 * How and when will you get paid?
 
-**— STATUS**
+**B5 — STATUS**
 
 * Are you an employee? A contractor? A purchaser? A seller?
 
-**— OWNERSHIP AND TRANSFER**
+**B6 — OWNERSHIP AND TRANSFER**
 
 * Is IP or property involved?
 * Are you transferring those rights?
 * How and under what conditions does that happen?
 
-**— INDEMNITY AND LIABILITY**
+**B7 — INDEMNITY AND LIABILITY**
 
 * What can you be held responsible for?
 * Are you able to be compensated for losses?
 
-**— PENALTY AND DAMAGES**
+**B8 — PENALTY AND DAMAGES**
 
 * If you break the rules of the contract, are there consequences?
 * And are there limits to those consequences?
 
-**— ASSIGNMENT**
+**B9 — ASSIGNMENT**
 
 * Can a party assign the rights of this contract to a 3rd party?
 * Can they do that without your permission?
 
-**— ARBITRATION AND/OR GOVERNING LAW**
+**B10 — ARBITRATION AND/OR GOVERNING LAW**
 
 * How are disagreements settled?
 * Which body of law will be used to interpret the agreement? (i.e. which US state, country, etc.)
 
-**— RENEGOTIATION AND RENEWAL**
+**B11 — RENEGOTIATION AND RENEWAL**
 
 * Can you change parts of the agreement after you sign it?
 * If the contract period expires, can you renew it? Is renewal automatic?
 
-**— SEVERABILITY AND TERMINATION**
+**B12 — SEVERABILITY AND TERMINATION**
 
 * How can you get out of the contract?
 * What can invalidate the contract?
 * If the contract is canceled, what are you still responsible for?
 
-**— SPECIAL PROVISIONS OR “GENERAL”**
+**B13 — SPECIAL PROVISIONS OR “GENERAL”**
 
 * This is the dumping ground where you will find additional clauses and provisions not already covered by “standard” sections of the contract.
 
