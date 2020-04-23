@@ -140,7 +140,7 @@ This course has eight units. Each unit is a *basic* primer on a set of business 
 | Twelve   | April 9     | Communications                          | Networking Workshop       |
 | Thirteen | April 23    | Strategy                                | Speed Presentations       |
 | Fourteen | April 30    | Strategy                                | Business Model Generation |
-| Fifteen  | TBA         | *Course Final*                          | *Pitch!*                  |
+| Fifteen  | May 7 (1-4pm)        | *Course Final*                          | *Pitch!*                  |
 
 ### F. Communication methods
 
