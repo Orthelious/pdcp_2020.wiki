@@ -4,7 +4,7 @@
 * Presentation Skills
 * Building Networking Skills
 
-
+Going viral ain't common and it ain't easy. So how do we get our names out there? During this unit, we'll discuss the basics of building a marketing plan, how to work with media, and networking and presentation skills.
 
 # 1. A Primer on Marketing
 
